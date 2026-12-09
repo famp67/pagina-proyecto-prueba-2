@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Todo Ruedas y Más Ruedas C.A.</title>
+    <link rel="icon" href="../img/ruedaicono.jpg" type="image/jpeg">
+    <link rel="stylesheet" href="../css/style2.css">
+</head>
+<body>
+
+    <header>
+        <a href="../catalogo.html"><strong>Volver atrás</strong></a>
+    </header>
+
+    <main class="caja-formulario">
+        <h1>Contáctanos</h1>
+        <p>Déjanos tus datos y tu mensaje para atenderte.</p>
+
+        <form action="mailto:correempresaejemplo@gmail.com" method="post" enctype="text/plain">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="Nombre" placeholder="Escribe tu nombre completo..." required>
+
+            <label for="correo">Correo electrónico:</label>
+            <input type="email" id="correo" name="Correo" placeholder="Escribe tu correo electrónico..." required>
+
+            <p><strong>¿Quieres que te enviemos nuestro catálogo completo?</strong></p>
+            <label for="catalogosi">Sí</label>
+            <input type="checkbox" id="catalogosi" name="Catalogo" value="Si">
+
+            <label for="catalogono">No</label>
+            <input type="checkbox" id="catalogono" name="Catalogo" value="No">
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="Mensaje" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Todo Ruedas y Más Ruedas C.A. - Todos los derechos reservados.</p>
+        <p>Barquisimeto, Estado Lara, Venezuela.</p>
+    </footer>
+
+</body>
+</html>
